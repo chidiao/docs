@@ -1,6 +1,8 @@
 import type { DefaultTheme } from 'vitepress'
 
-const items: DefaultTheme.SidebarItem[] = [
+import { items as rn } from '../rn/sidebar.ts'
+
+const react: DefaultTheme.SidebarItem[] = [
   {
     text: 'React',
     items: [
@@ -15,8 +17,9 @@ const items: DefaultTheme.SidebarItem[] = [
   }
 ]
 
-const sidebar: DefaultTheme.Sidebar = {
-  '/react/': items
-}
+const items: DefaultTheme.SidebarItem[] = [...react, ...rn]
 
-export default sidebar
+export default {
+  '/react/': items,
+  '/rn/': items
+} satisfies DefaultTheme.Sidebar
