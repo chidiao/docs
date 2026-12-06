@@ -37,3 +37,9 @@
 | --- | --- |
 | [Clash Verge Rev](https://github.com/clash-verge-rev/clash-verge-rev) | 跨平台 Clash 客户端，支持规则分流与 TUN。 |
 | [FlClash](https://github.com/concord-net/FlClash) | 基于 mihomo 内核的跨平台代理客户端，支持规则分流与 TUN。 |
+
+## 下载工具
+
+| 名称 | 简介 |
+| --- | --- |
+| [Gopeed](https://gopeed.com/) | 跨平台下载器，支持 HTTP、FTP、HLS、BitTorrent 与磁力链接。 |
