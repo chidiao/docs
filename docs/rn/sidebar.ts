@@ -3,8 +3,8 @@ import type { DefaultTheme } from 'vitepress'
 export const items: DefaultTheme.SidebarItem[] = [
   {
     text: 'React Native',
+    link: '/rn/',
     items: [
-      { text: '开始', link: '/rn/' },
       { text: 'Expo', link: '/rn/expo' }
     ]
   }

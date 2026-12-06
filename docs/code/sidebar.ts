@@ -8,7 +8,8 @@ const items: DefaultTheme.SidebarItem[] = [
       { text: 'Time', link: '/code/time' },
       { text: 'Git', link: '/code/git' },
       { text: 'Docker', link: '/code/docker/' },
-      { text: '宝塔', link: '/code/baota/' }
+      { text: '宝塔', link: '/code/baota/' },
+      { text: '系统', link: '/code/os' }
     ]
   }
 ]

@@ -3,8 +3,8 @@ import type { DefaultTheme } from 'vitepress'
 const items: DefaultTheme.SidebarItem[] = [
   {
     text: 'Nuxt',
+    link: '/nuxt/',
     items: [
-      { text: 'Start', link: '/nuxt/' },
       { text: 'fetch', link: '/nuxt/fetch' },
       { text: 'i18n', link: '/nuxt/i18n' }
     ]

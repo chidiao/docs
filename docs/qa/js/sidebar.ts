@@ -18,8 +18,8 @@ const sidebar: DefaultTheme.SidebarItem[] = [
   },
   {
     text: '类型',
+    link: '/qa/js/type/',
     items: [
-      { text: '数据类型', link: '/qa/js/type/' },
       { text: '对象', link: '/qa/js/type/object' },
       { text: '数组', link: '/qa/js/type/array' }
     ]

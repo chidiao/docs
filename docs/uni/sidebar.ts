@@ -5,8 +5,8 @@ import { items as wx } from '../wx/sidebar.ts'
 const uni: DefaultTheme.SidebarItem[] = [
   {
     text: 'Uniapp',
+    link: '/uni/',
     items: [
-      { text: 'uniapp', link: '/uni/' },
       { text: 'global', link: '/uni/global' },
       { text: 'uniui', link: '/uni/uniui' },
       { text: 'uview', link: '/uni/uview' },

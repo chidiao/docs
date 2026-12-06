@@ -5,8 +5,8 @@ import { items as rn } from '../rn/sidebar.ts'
 const react: DefaultTheme.SidebarItem[] = [
   {
     text: 'React',
+    link: '/react/',
     items: [
-      { text: '开始', link: '/react/' },
       { text: '组件', link: '/react/component' },
       { text: 'Class', link: '/react/class' },
       { text: 'Hook', link: '/react/hook' },

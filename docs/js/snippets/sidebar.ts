@@ -3,8 +3,8 @@ import type { DefaultTheme } from 'vitepress'
 export const items: DefaultTheme.SidebarItem[] = [
   {
     text: 'Snippets',
+    link: '/js/snippets/',
     items: [
-      { text: 'index', link: '/js/snippets/' },
       { text: 'tree', link: '/js/snippets/tree' }
     ]
   }

@@ -25,8 +25,8 @@ const items: DefaultTheme.SidebarItem[] = [
   },
   {
     text: 'Style',
+    link: '/vue/style/',
     items: [
-      { text: 'Class & Style', link: '/vue/style/' },
       { text: 'Scoped', link: '/vue/style/scoped' },
       { text: 'v-bind', link: '/vue/style/v-bind' },
       { text: 'Transition', link: '/vue/style/transition' },

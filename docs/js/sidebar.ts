@@ -7,8 +7,8 @@ import { items as utils } from './utils/sidebar.ts'
 const items: DefaultTheme.SidebarItem[] = [
   {
     text: 'JavaScript',
+    link: '/js/',
     items: [
-      { text: '开始', link: '/js/' },
       { text: 'Bom', link: '/js/dom/bom' },
       { text: 'Dom', link: '/js/dom/dom' },
       { text: 'Event', link: '/js/event' },
@@ -24,8 +24,8 @@ const items: DefaultTheme.SidebarItem[] = [
   },
   {
     text: 'Types',
+    link: '/js/types/',
     items: [
-      { text: 'Types', link: '/js/types/' },
       { text: 'Number', link: '/js/types/number' },
       { text: 'Array', link: '/js/types/array' },
       { text: 'String', link: '/js/types/string' },

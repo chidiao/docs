@@ -3,8 +3,8 @@ import type { DefaultTheme } from 'vitepress'
 const items: DefaultTheme.SidebarItem[] = [
   {
     text: 'Typescript',
+    link: '/ts/',
     items: [
-      { text: 'Index', link: '/ts/' },
       { text: '类型', link: '/ts/types' }
     ]
   }

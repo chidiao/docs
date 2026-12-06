@@ -39,6 +39,7 @@ description: 本项目（VitePress）顶部导航（nav）与侧栏（sidebar）
 ## Sidebar 约定
 
 - 每个目录一个 `sidebar.ts`，导出命名 `items` 与默认路由表 `{ '/<dir>/': items }`。
+- 分组标题通过 `link` 指向该组首页（「收藏夹」→ `/nav/`、「Skills」→ `/skills/`），不再单列「总览」「首页」「Index」「Start」等索引条目。
 - 子目录可各自维护 `sidebar.ts`，由父级 `import` 后 `...spread` 合并（见 `js/sidebar.ts`、`vue/sidebar.ts`、`qa/sidebar.ts`）。
 - 隐藏目录（`me`）同样提供并注册 sidebar，仅不写入 nav。
 - **公用 sidebar**：每个目录各自维护 `sidebar.ts`（配置不搬到别处）；宿主目录 `import { items as <child> }` 后合并进自己的 `items`，再把同一组 `items` 映射到多个路由 key。

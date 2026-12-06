@@ -2,11 +2,9 @@
 
 ## 项目相关
 
-### Prettier
-
-[Prettier - Code formatter](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)
-
-代码格式化工具，统一代码风格，支持保存自动格式化。
+| 名称 | 简介 |
+| --- | --- |
+| [Prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode) | 代码格式化工具，统一风格，支持保存自动格式化。 |
 
 ### UnoCSS
 
@@ -58,32 +56,10 @@ Less 编译插件，保存时生成同名 CSS 文件。
 
 ## 效率工具
 
-### GitLens
-
-[GitLens — Git supercharged](https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens)
-
-Git 增强，提供行内 blame、文件/行历史、提交对比、CodeLens 等。
-
-### Live Server
-
-[Live Server](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer)
-
-启动本地开发服务器，静态/动态页面实时刷新。
-
-### Code Runner
-
-[Code Runner](https://marketplace.visualstudio.com/items?itemName=formulahendry.code-runner)
-
-一键运行多种语言的代码片段/文件。
-
-### Version Lens
-
-[Version Lens](https://marketplace.visualstudio.com/items?itemName=pflannery.vscode-versionlens)
-
-用 CodeLens 显示 package 依赖的最新版本。
-
-### Typora: Open in Typora
-
-[Typora: Open in Typora](https://marketplace.visualstudio.com/items?itemName=typora.typora-open-in-typora)
-
-右键将 Markdown 文件在 Typora 中打开。
+| 名称 | 简介 |
+| --- | --- |
+| [GitLens](https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens) | Git 增强，提供行内 blame、历史、提交对比与 CodeLens。 |
+| [Live Server](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer) | 启动本地开发服务器，静态/动态页面实时刷新。 |
+| [Code Runner](https://marketplace.visualstudio.com/items?itemName=formulahendry.code-runner) | 一键运行多种语言的代码片段或文件。 |
+| [Version Lens](https://marketplace.visualstudio.com/items?itemName=pflannery.vscode-versionlens) | 用 CodeLens 显示 package 依赖的最新版本。 |
+| [Typora](https://marketplace.visualstudio.com/items?itemName=typora.typora-open-in-typora) | 右键将 Markdown 文件在 Typora 中打开。 |

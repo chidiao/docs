@@ -3,8 +3,8 @@ import type { DefaultTheme } from 'vitepress'
 const items: DefaultTheme.SidebarItem[] = [
   {
     text: 'CSS',
+    link: '/css/',
     items: [
-      { text: 'Start', link: '/css/' },
       { text: 'Utils', link: '/css/utils' },
       { text: 'Selector', link: '/css/selector' },
       { text: 'Text', link: '/css/text' },
@@ -38,9 +38,9 @@ const items: DefaultTheme.SidebarItem[] = [
       },
       {
         text: 'Grid',
+        link: '/css/grid/',
         collapsed: true,
         items: [
-          { text: 'Index', link: '/css/grid/' },
           { text: 'Container', link: '/css/grid/container' },
           { text: 'Item', link: '/css/grid/item' }
         ]

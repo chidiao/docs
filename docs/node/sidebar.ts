@@ -13,11 +13,13 @@ const items: DefaultTheme.SidebarItem[] = [
   },
   {
     text: 'Express',
-    items: [{ text: 'Express', link: '/node/express/' }]
+    link: '/node/express/',
+    items: []
   },
   {
     text: 'NestJS',
-    items: [{ text: 'NestJS', link: '/node/nest/' }]
+    link: '/node/nest/',
+    items: []
   }
 ]
 

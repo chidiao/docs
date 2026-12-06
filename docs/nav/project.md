@@ -1,20 +1,14 @@
-# 项目
+# 开源项目
 
-### BigDataView
+## 可视化模板
 
-[BigDataView](https://github.com/iGaoWei/BigDataView)
+| 名称 | 简介 |
+| --- | --- |
+| [BigDataView](https://github.com/iGaoWei/BigDataView) | 100+ 套大数据可视化大屏模板，覆盖政务、交通、金融等行业。 |
 
-100+ 套大数据可视化大屏 HTML5 模板，含政务、交通、金融、物流等行业。
+## 音乐应用
 
-### MoeKoe Music
-
-[MoeKoeMusic](https://github.com/MoeKoeMusic/MoeKoeMusic)
-
-开源高颜值酷狗第三方客户端，基于 Vue3 + Electron，支持 Windows / macOS / Linux / Web。
-
-### KuGouMusicApi
-
-[KuGouMusicApi](https://github.com/MakcRe/KuGouMusicApi)
-
-酷狗音乐 Node.js API 服务，提供登录、歌单、搜索、播放等接口。
-
+| 名称 | 简介 |
+| --- | --- |
+| [MoeKoeMusic](https://github.com/MoeKoeMusic/MoeKoeMusic) | 开源酷狗第三方客户端，基于 Vue3 + Electron，跨平台。 |
+| [KuGouMusicApi](https://github.com/MakcRe/KuGouMusicApi) | 酷狗音乐 Node.js API，提供登录、歌单、搜索与播放接口。 |
